@@ -1,8 +1,8 @@
 # 魏宇 · AI 产品与数据策略作品集
 
-更新日期：2026 年 12 月 4 日 · 西交利物浦大学（数据科学与大数据技术 · 全英文授课 · 2028 届） · `yu.wei24@student.xjtlu.edu.cn`
+更新日期：2026 年 12 月 4 日 · 西交利物浦大学（数据科学与大数据技术 · **专业前 10%** · 全英文授课 · 2028 届） · 2026.12.12 起可上海/苏州线下全勤（无期末统考冲突） · `yu.wei24@student.xjtlu.edu.cn`
 
-[四页 PDF](yu-wei-portfolio.pdf) · [Word 版](yu-wei-portfolio.docx) · [返回仓库首页](../README.md)
+[四页 PDF](yu-wei-portfolio.pdf) · [返回仓库首页](../README.md)
 
 ## Case 01 ｜ QuantLab AI 投教与历史模拟平台
 

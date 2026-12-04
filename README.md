@@ -1,9 +1,9 @@
 # 魏宇 · AI 产品与数据策略作品集
 
-西交利物浦大学 · 数据科学与大数据技术本科（全英文授课 · 2028 届） · `yu.wei24@student.xjtlu.edu.cn`  
-到岗安排：2026.12 底寒假起可上海线下全勤 · 春季学期支持灵活到岗与远程衔接 · 2027 暑期可全职连续实习
+西交利物浦大学 · 数据科学与大数据技术本科（**专业前 10%** · 全英文授课 · 2028 届） · `yu.wei24@student.xjtlu.edu.cn`  
+到岗安排：**2026.12.12 起可上海/苏州线下全勤（每周 5 天 · 全课程作业制无期末统考冲突 · 可连续实习 3–6 个月）**
 
-[**四页作品集 PDF**](portfolio/yu-wei-portfolio.pdf) · [Word 版](portfolio/yu-wei-portfolio.docx) · [Markdown 版](portfolio/yu-wei-portfolio.source.md) · [QuantLab 免登录交互演示](https://edmund45501.softr.app/about?try=1&lang=zh) · [**全线产品需求文档（PRD 目录）**](prds/README.md)
+[**四页作品集 PDF**](portfolio/yu-wei-portfolio.pdf) · [在线图文案例](portfolio/yu-wei-portfolio.source.md) · [QuantLab 免登录交互演示](https://edmund45501.softr.app/about?try=1&lang=zh) · [**全线产品需求文档（PRD 目录）**](prds/README.md)
 
 ## 核心项目与数据案例
 
@@ -17,7 +17,7 @@
 
 ## English Overview (For Global / MNC Reviewers)
 
-**Yu Wei (魏宇)** · BEng in Data Science and Big Data Technology, Xi'an Jiaotong-Liverpool University (100% English-Taught, Class of 2028) · `yu.wei24@student.xjtlu.edu.cn`
+**Yu Wei (魏宇)** · BEng in Data Science and Big Data Technology, Xi'an Jiaotong-Liverpool University (**Top 10% in Major**, 100% English-Taught, Class of 2028) · Available Dec 12, 2026 (5 Days/Week On-Site in Shanghai/Suzhou, No Final Exam Conflict, 3–6 Months) · `yu.wei24@student.xjtlu.edu.cn`
 
 - **QuantLab ([Case 01](cases/quantlab.md) · [Live Demo](https://edmund45501.softr.app/about?try=1&lang=en))**: Decoupled LLM JSON plan drafting from a deterministic 1,211-day ETF backtest engine (`5 bps` fees). Built a **60-case evaluation benchmark** (`score.mjs`), ran a 12-case frozen live replay (**8/12 pass**, isolating 3 slot-index misassignments and 1 holdout drawdown flip), and shipped 4 UX improvements driven by 10 external testers.
 - **AppliedAI & ServeTrace ([Case 03](cases/appliedai-platform.md))**: Implemented pre-retrieval ACL isolation across SQLite FTS5 & Chroma (`0/9` unauthorized leakage, `9/9` authorized recall), JSON Schema tool-calling contracts (**10/10 single-step routing, 2/2 two-step value passing** on live `deepseek-chat`), and an OpenAI-compatible FastAPI/Redis gateway (`HTTP 429` + `Retry-After`, prompt-redacted telemetry).
