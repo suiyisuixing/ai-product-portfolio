@@ -1,5 +1,11 @@
-# ServeTrace · 模型调用网关
+# ServeTrace · OpenAI 兼容模型调用治理网关
 
-ServeTrace 为 AppliedAI 提供非流式模型转发。调用方用 Key 访问模型，超限时依据 `Retry-After` 安排重试，并可用请求 ID 在控制台定位本次调用。
+ServeTrace 是与 AppliedAI 配套构建的轻量级大模型调用转发网关（FastAPI + Redis / Memory），聚焦解决内部应用直连模型接口时**凭证失控、配额突发打满与跨服务延迟难归因**三类问题。
 
-[查看完整案例中的网关规则、耗时说明和日志截图](appliedai-platform.md#servetrace) · [返回案例目录](README.md)
+| 治理维度 | 网关规则与接口行为 | 实测验收结果 |
+| --- | --- | --- |
+| **API Key 生命周期** | 创建凭证时完整明文仅展示一次，列表永久掩码；支持停用与删除分级拦截 | 停用返回 `HTTP 403`，删除或无效凭证返回 `HTTP 401` |
+| **单 Key 滑动窗口限流** | 支持 Redis 与内存双后端按窗口配额计数，超限返回标准错误信封与退避秒数 | `3 req / 60s` 突发 5 次实测稳定返回 `3×200 + 2×429`（附 `Retry-After`） |
+| **全链路耗时与隐私日志** | 透传 `X-Request-Id` 关联问答端总耗时与网关转发耗时，控制台支持多维筛选 | 默认不落盘完整 Prompt 与回答明文，重启后追踪记录可持久回查 |
+
+[查看完整联调案例、架构取舍与控制台截图](appliedai-platform.md#3-servetrace-转发网关与日志规则) · [查看全线 PRD](../prds/appliedai-servetrace-prd.md) · [返回案例目录](README.md)
