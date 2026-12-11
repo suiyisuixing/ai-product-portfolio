@@ -25,7 +25,7 @@
 
 ## 数据来源与复跑
 
-在隔离的 PostgreSQL 18.6 数据库导入四份全量归档工作簿已有的 CSV 导出，实跑 [Film Database System](https://github.com/suiyisuixing/film-database-system) 的建表、入暂存、入正式表和约束 SQL。用 PostgreSQL 和 Python 各自对发布年份的六个分组及全量计算三项计数、三项比率，**7 个上下文共 42 个值一致**。本仓只发布汇总对账表。完整工作簿和行级导出保存在本地。
+在隔离的 PostgreSQL 18.6 数据库导入四份全量归档工作簿已有的 CSV 导出，实跑 Film Database System（输入源码 commit `bb9343cc12ac00a9510d8048a0e5d1a7a0d34274`） 的建表、入暂存、入正式表和约束 SQL。用 PostgreSQL 和 Python 各自对发布年份的六个分组及全量计算三项计数、三项比率，**7 个上下文共 42 个值一致**。本仓只发布汇总对账表。完整工作簿和行级导出保存在本地。
 
 | 本次数据指纹 | SHA-256 |
 | --- | --- |
