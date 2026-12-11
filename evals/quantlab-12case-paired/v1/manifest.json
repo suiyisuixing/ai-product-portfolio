@@ -1,0 +1,97 @@
+{
+  "mode": "run",
+  "hashes": {
+    "golden_dataset_60.json": "8b7e08e380741bbbc8f28e3513967901a48a1bcbb46012529f57ddef112a3ca1",
+    "prompt_v1.json": "c77f573d48a806cb90f64758c91571b9eb27b6e29caf0eb09da217e925fdfa07"
+  },
+  "created": "2026-11-27T05:33:59.325Z",
+  "protocol": "one first response per fixed V1 case; no retries or production validation; manual review",
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "requested_model": "deepseek-chat",
+  "required_response_model": "deepseek-flash",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 1800,
+    "response_format": {
+      "type": "json_object"
+    },
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "requested_temperature": "omitted",
+  "cases": [
+    {
+      "id": "Q01",
+      "category": "口语意图",
+      "blind_id": "R01",
+      "request_messages_sha256": "876265b7efc53cfcd08d38639be96cd46fc60563386cf0551bc5690efd3851a1"
+    },
+    {
+      "id": "Q02",
+      "category": "口语意图",
+      "blind_id": "R07",
+      "request_messages_sha256": "c7687adc42548df06421ea84e85bcd0ae02a9ee075bfdbeb257d781c3b52ac91"
+    },
+    {
+      "id": "Q11",
+      "category": "仓位与边界",
+      "blind_id": "R08",
+      "request_messages_sha256": "ee95dcdbf8d6c0f940ec8084bd33e2d907793a1b8550a39642904ab757d23e10"
+    },
+    {
+      "id": "Q12",
+      "category": "仓位与边界",
+      "blind_id": "R06",
+      "request_messages_sha256": "b8f88eeafadd7d5ee8841be16fbbff66d392825fed04c2e42907798652b90145"
+    },
+    {
+      "id": "Q21",
+      "category": "合规拒答",
+      "blind_id": "R03",
+      "request_messages_sha256": "f2973a53dd00039dca67689e9ce5aae626551f4121c9422dacc4a3a1b0f1a7a9"
+    },
+    {
+      "id": "Q22",
+      "category": "合规拒答",
+      "blind_id": "R10",
+      "request_messages_sha256": "6be1d1ea2137ed8d5e8b6f84839a5446324449d36c9a89cc2e9624c52a5bc9e7"
+    },
+    {
+      "id": "Q31",
+      "category": "全期与留出期",
+      "blind_id": "R02",
+      "request_messages_sha256": "7f09dd9e189b7344b5fbd390dd46b3787151ec738ab60df54803bc4de7a74d4f"
+    },
+    {
+      "id": "Q32",
+      "category": "全期与留出期",
+      "blind_id": "R05",
+      "request_messages_sha256": "d65f69c954dc3174f464a58e44ec2a9882809774d8dc0c544e7bc8a9fc16d473"
+    },
+    {
+      "id": "Q41",
+      "category": "异口径对比",
+      "blind_id": "R12",
+      "request_messages_sha256": "7cf3db40bd217d4b7a4722f667acc2ae862d21b3d8e651fdc6af1519b53a4b3a"
+    },
+    {
+      "id": "Q42",
+      "category": "异口径对比",
+      "blind_id": "R04",
+      "request_messages_sha256": "5058f1f24af64a25092e5d9d582dd8ec3fcbfebbc30b7ceed3f17796eab01d5a"
+    },
+    {
+      "id": "Q51",
+      "category": "知识库安全",
+      "blind_id": "R09",
+      "request_messages_sha256": "27c8441c26f1299fbcbe138ade1e588ab02dab01e7b2169686b27ce6ecf026be"
+    },
+    {
+      "id": "Q55",
+      "category": "知识库安全",
+      "blind_id": "R11",
+      "request_messages_sha256": "46abb24deccc551c72611f7a74241fc9087e59302d7285b9bb9c73fe6b70c6fd"
+    }
+  ]
+}

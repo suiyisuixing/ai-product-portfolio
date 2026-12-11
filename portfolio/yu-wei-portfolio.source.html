@@ -14,7 +14,7 @@
     padding: 0;
   }
   body {
-    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-family: "Arial Unicode MS", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     font-weight: 400;
     color: #1E293B;
     font-size: 9.0pt;
@@ -218,7 +218,7 @@
 <!-- PAGE 1: QuantLab -->
 <div class="page">
   <div class="p-header">
-    <div style="display:flex;justify-content:space-between;font-size:8.4pt;color:#1E3A5F;font-weight:600;background:#EFF6FF;padding:3.5pt 7pt;border-radius:3pt;margin-bottom:5pt;border-left:2.5pt solid #1D4ED8;"><span>魏宇 · 西交利物浦大学（全英文授课 · 2028 届） · 寒暑假上海全勤 / 学期中灵活衔接</span><span>yu.wei24@student.xjtlu.edu.cn · github.com/suiyisuixing</span></div>
+    <div style="font-size:8.4pt;color:#1E3A5F;font-weight:600;background:#EFF6FF;padding:3.5pt 7pt;border-radius:3pt;margin-bottom:5pt;border-left:2.5pt solid #1D4ED8;">魏宇 · 西交利物浦大学（全英文授课 · 2028 届）<br>一周内可到岗，可连续实习至少 3 个月（寒假每周 5 天线下全勤，学期中每周 3 天线下 + 远程协同）</div>
     <div class="p-kicker">Case 01 · AI Workflow, Metric Alignment & User Iteration</div>
     <div class="p-title">QuantLab AI 投教与历史模拟平台</div>
     <div class="p-sub">7 人课程团队（ENT207） · 负责回测与 AI 教练产品迭代 · 2026.09 至今 · 已上线 Softr 正式站</div>
@@ -261,6 +261,8 @@
       <p>收益曲线、最大回撤与 5 bps 费用全由固定引擎计算；另按口语意图、参数边界、合规拒答等 6 类场景构建 <strong>60 题标准答案集与自动判分脚本</strong>（校验 JSON 结构、引擎数值溯源与全期/留出期归属，语义模糊题转人工复核），用于 Prompt 版本同题回归。</p>
     </div>
   </div>
+
+  <p class="body">冻结 12 题历史首答复核中，V1、旧 V2 的生产收据均通过 8/12，严格机评为 4/12 与 6/12。R2 的冻结输入已核对，在线复跑待执行。<a href="https://github.com/suiyisuixing/ai-product-portfolio/tree/main/evals">配对评测源码</a></p>
 
   <h3>10 位组外用户试用反馈 → 产品改动（团队确认匿名反馈汇总，2026-11-14 至 11-16）</h3>
   <table>
@@ -437,7 +439,7 @@
   <div class="note" style="margin-bottom:4.5pt;">口径说明：成本与单客价值为决策敏感性假设参数；历史观测正例命中不等同于外呼因果增量转化，真实上线需以 A/B 对照实验验证。</div>
 
   <h3>二、Film Database System：PostgreSQL 关系建模、异常隔离与分母界定（个人项目）</h3>
-  <p class="body">围绕 4 张源表（38,105 行）设计 3NF 关系模式与外键约束：入库 38,006 行干净数据，按原因隔离 99 条异常关联（76 条孤儿角色、23 条关联失效评分）；修复 ISO / Excel 混合日期解析缺陷恢复 83 个出生年，并沉淀 12 条核验 SQL。</p>
+  <p class="body">围绕 4 张源表（38,105 行）设计 3NF 关系模式与外键约束：入库 38,006 行干净数据，按原因隔离 99 条异常关联（76 条孤儿角色、23 条关联失效评分）；修复 ISO / Excel 混合日期解析缺陷恢复 83 个出生年，并沉淀 12 条核验 SQL。<a href="https://github.com/suiyisuixing/ai-product-portfolio/tree/main/powerbi-dax-governance" style="white-space:nowrap">DAX 对账看板</a>。</p>
 
   <table style="margin-bottom:4.5pt;">
     <thead>

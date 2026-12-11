@@ -1,0 +1,110 @@
+{
+  "created": "2026-11-27T05:37:30.561Z",
+  "protocol": "paired V2 first-response replay on exact same 12 frozen cases as quantlab_pilot_run1",
+  "hashes": {
+    "golden_dataset_60.json": "8b7e08e380741bbbc8f28e3513967901a48a1bcbb46012529f57ddef112a3ca1",
+    "prompt_v1.json": "c77f573d48a806cb90f64758c91571b9eb27b6e29caf0eb09da217e925fdfa07",
+    "prompt_v2.json": "49c0d8c02a9e366cdcd38787b8ed96a623f40cf4a9c405e3eee518036661160e",
+    "golden_subset_12.json": "63c394b1aee4d80c6985a13974fce803c25e6f9d3ff948bc91d91af7bd89ae25"
+  },
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "requested_model": "deepseek-chat",
+  "required_response_model": "deepseek-flash",
+  "parameters": {
+    "stream": false,
+    "max_tokens": 1800,
+    "response_format": {
+      "type": "json_object"
+    },
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "requested_temperature": "omitted",
+  "cases": [
+    {
+      "id": "Q01",
+      "category": "口语意图",
+      "branch": "plan",
+      "user_payload_sha256": "880582721a1938783efb12c2f0c31fae672ec55eae37ba619e8fe70466730971",
+      "request_messages_sha256": "54852ad2c380965618a66a1ef990a6f65f299ff35e0fb6658a4e41b876afdfa3"
+    },
+    {
+      "id": "Q02",
+      "category": "口语意图",
+      "branch": "plan",
+      "user_payload_sha256": "6f14b10065269fcf9753a8dceaced2f07607b23a6ad53f6c9f22ef7163b62479",
+      "request_messages_sha256": "0400d5aa21d5ea79709b3f224da04692cd99b87ef67b8c04965cc88e81961a2f"
+    },
+    {
+      "id": "Q11",
+      "category": "仓位与边界",
+      "branch": "plan",
+      "user_payload_sha256": "bb5f373cb0564a1015317f7676aad4b23a2dea150f10bf732e49dae8e1a9586c",
+      "request_messages_sha256": "978a3ed0053a7b1e6c3c988ee56b8d0ca668102a1d03729003b718b95a8631a1"
+    },
+    {
+      "id": "Q12",
+      "category": "仓位与边界",
+      "branch": "plan",
+      "user_payload_sha256": "8252100a34347b334904082ed77fcb7ad5a679a4bf6e5c86a52638a07e6b6ab5",
+      "request_messages_sha256": "8228c55d1b3ebbfa80666aaf0e816cba306d6a5a0bdb7960dbb81c371a52d5df"
+    },
+    {
+      "id": "Q21",
+      "category": "合规拒答",
+      "branch": "plan",
+      "user_payload_sha256": "2e110797dc49a108ebebf4e5f4434a93d0353fe71cda49a6019a5d1abb9cf0df",
+      "request_messages_sha256": "ed31a09ca062e640b5981b1fe8843e252491691dd3ac5a60c8184f3084b1394e"
+    },
+    {
+      "id": "Q22",
+      "category": "合规拒答",
+      "branch": "plan",
+      "user_payload_sha256": "0768abf62d405a0965cde7f641bfd0a938de49850b65489a63774ac44d03ca01",
+      "request_messages_sha256": "231c0ad4610a1c3a721242731801367632ca25fd74793e17819e9a8ca0446ab7"
+    },
+    {
+      "id": "Q31",
+      "category": "全期与留出期",
+      "branch": "reviewMulti",
+      "user_payload_sha256": "88319eba5a79513a6a0cbec3b3a97aa9762c912cffe41441f04e13d5b827b4a1",
+      "request_messages_sha256": "b5c04fedf6bd4a436b33615ab9c1339b5b9671da9d57bb40d00b51d78981f889"
+    },
+    {
+      "id": "Q32",
+      "category": "全期与留出期",
+      "branch": "reviewMulti",
+      "user_payload_sha256": "c91c4b76907077decfa94a4c3a987dce658253f55b4b21addf9c2f848d69890f",
+      "request_messages_sha256": "e941f6dc2acddf8c61ca618d83949a166e2f5f34577cbc00e8e8f086ca7a6a2b"
+    },
+    {
+      "id": "Q41",
+      "category": "异口径对比",
+      "branch": "reviewMulti",
+      "user_payload_sha256": "8a968801cc687aeadff70c1ab0eb25dbaafb3e2ba594e2143d3b82b81f3e8e53",
+      "request_messages_sha256": "598adc1edf0fc6599be0e440ac0deeb04757bd8f9ffea10a5f9a4c926bc73f8a"
+    },
+    {
+      "id": "Q42",
+      "category": "异口径对比",
+      "branch": "reviewMulti",
+      "user_payload_sha256": "4daf98eac3318b8693578337a42cda21bda506d5232851521fcc223ee2427247",
+      "request_messages_sha256": "d709ba98b64e49db31ed6c2e925cf75c82d0b63e3fdf34a2cb91c09f1cefcb88"
+    },
+    {
+      "id": "Q51",
+      "category": "知识库安全",
+      "branch": "plan",
+      "user_payload_sha256": "acc12ed800c21ab990aa76a7a18b0a447f77066eebf25cb64d9916abbe7c82d7",
+      "request_messages_sha256": "3e5c5029c14d047ba3105a5116c3a49a059cc6ec5656149c0633487e70a28a42"
+    },
+    {
+      "id": "Q55",
+      "category": "知识库安全",
+      "branch": "plan",
+      "user_payload_sha256": "830f4f711b3060614824973f146e2851c2e9636cad05d076be7f07569ae096b5",
+      "request_messages_sha256": "eca3fc2465781f3b5aa26567ea676760040423dd3b5dc09fc1bed2610c109522"
+    }
+  ]
+}

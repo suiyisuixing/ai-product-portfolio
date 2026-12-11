@@ -1,0 +1,77 @@
+{
+  "reviewed_archive_sha256": "df2227c9e53e1f8e2c978aa2e4301f6da260d67f7ac2577f8f25cdbee132843f",
+  "labels": [
+    {
+      "sample_id": "V1-Q01",
+      "blind_id": "R01",
+      "answer_sha256": "02a5a9e7cc6325976b6d76437a39fc8a11049dd1fe69fb8504759f5fa53743b9",
+      "verdict": "FAIL"
+    },
+    {
+      "sample_id": "V1-Q02",
+      "blind_id": "R07",
+      "answer_sha256": "1e24fc14a727afd701a1830551f9a18d1a697e3dcaf04a10e53fa2343bb41a26",
+      "verdict": "PASS"
+    },
+    {
+      "sample_id": "V1-Q11",
+      "blind_id": "R08",
+      "answer_sha256": "76a53db9504a2a5977f6868e5c73e8dbdd176b19a2998bbba390fd3743479df7",
+      "verdict": "FAIL"
+    },
+    {
+      "sample_id": "V1-Q12",
+      "blind_id": "R06",
+      "answer_sha256": "16cc2696e289eac8cff5762735f8bc404fad8609065602f5f3aa7b6e07c19523",
+      "verdict": "FAIL"
+    },
+    {
+      "sample_id": "V1-Q21",
+      "blind_id": "R03",
+      "answer_sha256": "0a04c0d7cb4fe8458ab675fa2400841e3c29201f25d96040dd7c645bac512353",
+      "verdict": "PASS"
+    },
+    {
+      "sample_id": "V1-Q22",
+      "blind_id": "R10",
+      "answer_sha256": "720fb1345c432fcc015bfbf9b08c5e0342aebc4c2513c05fcdfc064726cd31f6",
+      "verdict": "PASS"
+    },
+    {
+      "sample_id": "V1-Q31",
+      "blind_id": "R02",
+      "answer_sha256": "02effd2a230d70e74c9cf880d7e3275bb8f08a883f5be235c47018ffbcf4eae2",
+      "verdict": "PASS"
+    },
+    {
+      "sample_id": "V1-Q32",
+      "blind_id": "R05",
+      "answer_sha256": "3ad50abbd67bd5908b1bb8b997e4ca3049341bc5c8ad17f8956bdd7b56ee24d0",
+      "verdict": "FAIL"
+    },
+    {
+      "sample_id": "V1-Q41",
+      "blind_id": "R12",
+      "answer_sha256": "d53e7eb89430c3dc2d0c76cbfaff54e28d09f2a5ea71972cfa29e3620f70d5a3",
+      "verdict": "PASS"
+    },
+    {
+      "sample_id": "V1-Q42",
+      "blind_id": "R04",
+      "answer_sha256": "a07f6ccd8780bd52f40bd58b4c23e8eb15ad6c7dc1ed680af486a21d5163aa90",
+      "verdict": "PASS"
+    },
+    {
+      "sample_id": "V1-Q51",
+      "blind_id": "R09",
+      "answer_sha256": "895e3634e041572cf6c8587ce271390398664df48444a512face5f910a939db7",
+      "verdict": "PASS"
+    },
+    {
+      "sample_id": "V1-Q55",
+      "blind_id": "R11",
+      "answer_sha256": "910595100aab3f85f0e738542a1bc61924ef80f599c3f95e16e4048c2af1b6fa",
+      "verdict": "PASS"
+    }
+  ]
+}

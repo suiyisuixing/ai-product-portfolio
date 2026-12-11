@@ -1,0 +1,18 @@
+// Create each expression separately under Modeling > New measure.
+// DimFilm[FilmID] (one) -> FactReview[FilmID] (many), active, single direction.
+// ID columns are whole numbers, nonblank, with enforced source keys.
+
+Film Count =
+COALESCE(DISTINCTCOUNT(DimFilm[FilmID]), 0)
+
+Reviewed Film Count =
+COALESCE(DISTINCTCOUNT(FactReview[FilmID]), 0)
+
+Film Review Coverage =
+DIVIDE([Reviewed Film Count], [Film Count])
+
+Reviews per Catalog Film =
+DIVIDE(COALESCE(COUNTROWS(FactReview), 0), [Film Count])
+
+Reviews per Reviewed Film =
+DIVIDE(COALESCE(COUNTROWS(FactReview), 0), [Reviewed Film Count])
