@@ -10,10 +10,10 @@
 
 | 模块 | 可核验入口 |
 | --- | --- |
-| ProofVault | [v1.1.2 发布记录](https://github.com/suiyisuixing/ProofVault/releases/tag/v1.1.2) · [FastMCP 三个只读工具](https://github.com/suiyisuixing/ProofVault/blob/39483290396b955dfe4bfa192fa6a6b297ae635d/mcp_agent/mcp_server.py) · [LangGraph 条件分流](https://github.com/suiyisuixing/ProofVault/blob/39483290396b955dfe4bfa192fa6a6b297ae635d/mcp_agent/langgraph_workflow.py) · [14 项测试](https://github.com/suiyisuixing/ProofVault/blob/39483290396b955dfe4bfa192fa6a6b297ae635d/mcp_agent/test_mcp_langgraph.py) |
+| ProofVault | [v1.2.0 发布记录](https://github.com/suiyisuixing/ProofVault/releases/tag/v1.2.0) · [FastMCP 三个只读工具](https://github.com/suiyisuixing/ProofVault/blob/8b6c268a69792b4551e63433126c783d4ca92189/mcp_agent/mcp_server.py) · [LangGraph 条件分流](https://github.com/suiyisuixing/ProofVault/blob/8b6c268a69792b4551e63433126c783d4ca92189/mcp_agent/langgraph_workflow.py) · [macOS CI · 506 后端、41 前端、14 MCP 全部通过](https://github.com/suiyisuixing/ProofVault/actions/runs/48792881064) |
 | QuantLab | [Q32 期间口径错例](evals/quantlab-12case-paired/README.md#q32-静默错例) · [score.mjs](evals/quantlab-12case-paired/score.mjs) · [LLM-as-Judge 校准代码与状态](evals/llm-judge-calibration/) |
 | Film DB | [19.2% 双分母 SQL](powerbi-dax-governance/reconcile.sql) · [DAX 度量、对账与看板](powerbi-dax-governance/) |
-| 源码抽样 | [ServeTrace 限流、ClassNote AI 录音与索引源码](code-samples/) · [Dify / RAGFlow / WrenAI 补丁目录说明](oss-patches/) |
+| 源码抽样 | [ServeTrace 限流、ClassNote AI 录音与索引源码](code-samples/) · [Dify / RAGFlow / WrenAI 本地实验归档状态](oss-patches/) |
 
 ## 核心项目与数据案例
 
@@ -34,4 +34,4 @@
 - **ClassNote AI ([Case 02](cases/classnote-ai.md))**: Shipped an installable local-first **macOS DMG** bilingual lecture workbench (`faster-whisper`), decoupling audio recording from ASR/translation failures with pre-flight model checks and recovering **76.8 minutes** of interrupted lecture audio.
 - **Analytics & SQL Governance ([Case 04](cases/data-analysis.md))**: Leakage-free outbound targeting threshold & Top-K capacity analysis (`81.0%` precision@100, `6.6x Lift`) and PostgreSQL 3NF dirty-data quarantine (`38,006` clean rows, `99` quarantined rows, 12 validation SQL scripts).
 
-更新于 2026 年 12 月 11 日
+更新于 2026 年 12 月 12 日
